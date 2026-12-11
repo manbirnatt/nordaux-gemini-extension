@@ -1,0 +1,12 @@
+{
+  "name": "nordaux",
+  "version": "1.0.0",
+  "description": "Canadian mortgage rates and calculators that follow Canadian lending rules: semi-annual compounding, CMHC insurance, the OSFI stress test and provincial land transfer taxes.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "nordaux": {
+      "httpUrl": "https://nordaux.com/mcp",
+      "timeout": 30000
+    }
+  }
+}
