@@ -1,5 +1,7 @@
 # Nordaux for Gemini CLI
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/manbirnatt-nordaux-gemini-extension-4f4kss?v=3c8db0af56f6404d5cb04893cd0417d4)](https://m8ven.ai/mcp/manbirnatt-nordaux-gemini-extension-4f4kss?s=readme)
+
 Canadian mortgage rates and calculators inside [Gemini CLI](https://github.com/google-gemini/gemini-cli),
 from [nordaux.com](https://nordaux.com).
 
